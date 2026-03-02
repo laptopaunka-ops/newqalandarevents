@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Qalandar Events — Karachi</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <img src="images/logo.png" alt="New Qalandar Events">
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="toggleMenu()">&#9776;</div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about" onclick="toggleMenu()">About</a></li>
+    <li><a href="#gallery" onclick="toggleMenu()">Gallery</a></li>
+    <li><a href="#services" onclick="toggleMenu()">Services</a></li>
+    <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-ornament">Est. Karachi</div>
+    <img src="images/logo.png" alt="Logo" class="hero-logo-img">
+    <h1>New Qalandar<br><span>Events</span></h1>
+    <p class="hero-sub">Weddings · Celebrations · Corporate · Gatherings</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn">Plan Your Event</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-image">
+    <img src="images/img8.jpg" alt="Event Setup">
+  </div>
+  <div class="about-text reveal">
+    <p class="section-label">Who We Are</p>
+    <h2 class="section-title">Crafting Moments<br>That Last Forever</h2>
+    <div class="divider"></div>
+    <p>New Qalandar Events is Karachi's premier event planning agency, dedicated to turning your vision into an extraordinary reality. From intimate gatherings to grand celebrations, we bring artistry, precision, and passion to every occasion.</p>
+    <p>With years of experience and an eye for timeless elegance, our team handles every detail — from concept and decor to execution — so you can simply enjoy your moment.</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="gallery-header reveal">
+    <p class="section-label">Our Work</p>
+    <h2 class="section-title">A Glimpse of<br><span>Our Events</span></h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item tall"><img src="images/img4.jpg" alt="Night Event"></div>
+    <div class="gallery-item"><img src="images/img6.jpg" alt="Elegant Setup"></div>
+    <div class="gallery-item"><img src="images/img9.jpg" alt="Bridal Stage"></div>
+    <div class="gallery-item"><img src="images/img2.jpg" alt="Garden Setup"></div>
+    <div class="gallery-item"><img src="images/img7.jpg" alt="Gold Table"></div>
+    <div class="gallery-item tall"><img src="images/img3.jpg" alt="Outdoor Ceremony"></div>
+    <div class="gallery-item"><img src="images/img1.jpg" alt="Table Setting"></div>
+    <div class="gallery-item"><img src="images/img5.jpg" alt="Grand Hall"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header reveal">
+    <p class="section-label">What We Do</p>
+    <h2 class="section-title">Our Services</h2>
+    <div class="divider" style="margin:2rem auto;"></div>
+  </div>
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <div class="service-icon">💍</div>
+      <h3>Weddings</h3>
+      <p>From mehndi to walima, we create breathtaking wedding experiences tailored to your dream day.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎉</div>
+      <h3>Private Celebrations</h3>
+      <p>Birthdays, anniversaries, baby showers — every milestone deserves a perfect celebration.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <h3>Corporate Events</h3>
+      <p>Professional, polished, and memorable corporate gatherings and brand activations.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌿</div>
+      <h3>Floral & Decor</h3>
+      <p>Stunning floral installations, elegant tablescapes, and immersive venue transformations.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Lighting & Ambiance</h3>
+      <p>Chandeliers, fairy lights, and dramatic lighting designs that set the perfect mood.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🍽️</div>
+      <h3>Full Event Management</h3>
+      <p>End-to-end planning and on-the-day coordination for a seamless, stress-free experience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-image">
+    <img src="images/img9.jpg" alt="Contact">
+    <div class="contact-image-overlay">
+      <div class="divider" style="margin:0 auto 1.5rem;"></div>
+      <h2>Let's Create<br>Something Beautiful</h2>
+      <div class="divider" style="margin:1.5rem auto 0;"></div>
+    </div>
+  </div>
+  <div class="contact-form reveal">
+    <p class="section-label">Get In Touch</p>
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-item-icon">📞</div>
+        <div class="contact-item-text">
+          <h4>Phone / WhatsApp</h4>
+          <a href="tel:+923132533110">0313 253 3110</a>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <div class="contact-item-text">
+          <h4>Location</h4>
+          <p>Karachi, Pakistan</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🌙</div>
+        <div class="contact-item-text">
+          <h4>Available For</h4>
+          <p>All Types of Events</p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:3rem;">
+      <a href="https://wa.me/923132533110" class="btn" target="_blank">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">
+    <img src="images/logo.png" alt="New Qalandar Events">
+  </div>
+  <p>© 2025 New Qalandar Events · Karachi, Pakistan</p>
+  <p style="margin-top:0.5rem;">All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
